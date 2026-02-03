@@ -1,0 +1,10 @@
+{
+    "manifest_version": 3,
+    "name": "Underwear Shorts Remover",
+    "description": "Hide Shorts!",
+    "version": "1.0.0",
+    "content_scripts": [{
+        "js": [ "content.js" ],
+        "matches": [ "*://*.youtube.com/*" ]
+    }]
+}
